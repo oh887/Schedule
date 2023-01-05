@@ -55,3 +55,8 @@ def historical_feature():
     """Feature added on 2023-06-23 21:46:00"""
     print('Historical feature working')
     return True
+# Historical update 2023-01-05 13:25:00
+def historical_feature():
+    """Feature added on 2023-01-05 13:25:00"""
+    print('Historical feature working')
+    return True
