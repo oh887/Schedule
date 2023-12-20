@@ -13,3 +13,9 @@ def feature_helper():
 
 if __name__ == "__main__":
     new_feature()
+
+# Historical update 2023-12-20 09:28:00
+def historical_feature():
+    """Feature added on 2023-12-20 09:28:00"""
+    print('Historical feature working')
+    return True
